@@ -1,0 +1,1641 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 6.1.1 (Python 3.7.4 on win32)" generated="20260223 08:31:07.848" rpa="false" schemaversion="4">
+<suite id="s1" name="Tests" source="C:\Users\Automate\Desktop\TestAutomateQuestion_Peerapat\tests">
+<suite id="s1-s1" name="TestQuestion01" source="C:\Users\Automate\Desktop\TestAutomateQuestion_Peerapat\tests\TestQuestion01.robot">
+<kw name="Disable Auto Screenshot" library="common01" type="SETUP">
+<kw name="Register Keyword To Run On Failure" library="SeleniumLibrary">
+<arg>NONE</arg>
+<doc>Sets the keyword to execute, when a SeleniumLibrary keyword fails.</doc>
+<msg timestamp="20260223 08:31:08.101" level="INFO">No keyword will be run on failure.</msg>
+<status status="PASS" starttime="20260223 08:31:08.101" endtime="20260223 08:31:08.101"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:08.100" endtime="20260223 08:31:08.101"/>
+</kw>
+<test id="s1-s1-t1" name="Test Question 01" line="7">
+<kw name="Open Browsers" library="Utils">
+<arg>${URL_selenium}</arg>
+<kw name="Open Browser" library="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<msg timestamp="20260223 08:31:08.104" level="INFO">Opening browser 'chrome' to base url 'https://www.selenium.dev/selenium/web/web-form.html'.</msg>
+<status status="PASS" starttime="20260223 08:31:08.104" endtime="20260223 08:31:11.199"/>
+</kw>
+<kw name="Maximize Browser Window" library="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" starttime="20260223 08:31:11.200" endtime="20260223 08:31:11.252"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:08.102" endtime="20260223 08:31:11.252"/>
+</kw>
+<kw name="Enter Text Input" library="common01">
+<kw name="Wait ${LOC_TEXT_INPUT} and input text ${TEXT_INPUT}" library="Utils" sourcename="Wait ${element} and input text ${text}">
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20260223 08:31:11.254" endtime="20260223 08:31:11.313"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${element}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:11.314" level="INFO">Typing text 'Entro QA' into text field 'id=my-text-id'.</msg>
+<status status="PASS" starttime="20260223 08:31:11.314" endtime="20260223 08:31:11.534"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:11.253" endtime="20260223 08:31:11.534"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:11.252" endtime="20260223 08:31:11.535"/>
+</kw>
+<kw name="Enter Password Input" library="common01">
+<kw name="Wait ${LOC_PASSWORD} and input text ${TEXT_PASSWORD}" library="Utils" sourcename="Wait ${element} and input text ${text}">
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20260223 08:31:11.536" endtime="20260223 08:31:11.569"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${element}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:11.571" level="INFO">Typing text 'P@ssw0rd!' into text field 'name=my-password'.</msg>
+<status status="PASS" starttime="20260223 08:31:11.569" endtime="20260223 08:31:11.673"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:11.535" endtime="20260223 08:31:11.673"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:11.535" endtime="20260223 08:31:11.673"/>
+</kw>
+<kw name="Enter Textarea Input" library="common01">
+<kw name="Wait ${LOC_TEXTAREA} and input text ${TEXT_TEXTAREA}" library="Utils" sourcename="Wait ${element} and input text ${text}">
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20260223 08:31:11.674" endtime="20260223 08:31:11.733"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${element}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:11.734" level="INFO">Typing text 'This is a test textarea input.' into text field 'name=my-textarea'.</msg>
+<status status="PASS" starttime="20260223 08:31:11.733" endtime="20260223 08:31:11.950"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:11.674" endtime="20260223 08:31:11.950"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:11.673" endtime="20260223 08:31:11.950"/>
+</kw>
+<kw name="Enter Disabled Input" library="common01">
+<kw name="Element Should Be Disabled" library="SeleniumLibrary">
+<arg>${LOC_DISABLED}</arg>
+<doc>Verifies that element identified by ``locator`` is disabled.</doc>
+<status status="PASS" starttime="20260223 08:31:11.951" endtime="20260223 08:31:11.978"/>
+</kw>
+<kw name="Run Keyword And Expect Error" library="BuiltIn">
+<arg>*</arg>
+<arg>Input Text</arg>
+<arg>${LOC_DISABLED}</arg>
+<arg>${TEXT_DISABLED}</arg>
+<doc>Runs the keyword and checks that the expected error occurred.</doc>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${LOC_DISABLED}</arg>
+<arg>${TEXT_DISABLED}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:11.981" level="INFO">Typing text 'Test Disabled Input' into text field 'name=my-disabled'.</msg>
+<msg timestamp="20260223 08:31:12.044" level="FAIL">InvalidElementStateException: Message: invalid element state: Element is not currently interactable and may not be manipulated
+  (Session info: chrome=145.0.7632.110)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6b5704435
+	0x7ff6b5704490
+	0x7ff6b549d49d
+	0x7ff6b54a5411
+	0x7ff6b54a8534
+	0x7ff6b54a85ff
+	0x7ff6b54ee034
+	0x7ff6b55217ca
+	0x7ff6b54eaa46
+	0x7ff6b5545728
+	0x7ff6b54e8e38
+	0x7ff6b54e9d23
+	0x7ff6b59d3b30
+	0x7ff6b59ce3b8
+	0x7ff6b59ee72a
+	0x7ff6b57207e5
+	0x7ff6b572978c
+	0x7ff6b570d794
+	0x7ff6b570d946
+	0x7ff6b56f3457
+	0x7ffd33b5e8d7
+	0x7ffd35bec40c
+</msg>
+<status status="FAIL" starttime="20260223 08:31:11.979" endtime="20260223 08:31:12.050"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:11.978" endtime="20260223 08:31:12.051"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:11.950" endtime="20260223 08:31:12.051"/>
+</kw>
+<kw name="Enter Readonly Input" library="common01">
+<kw name="Get Element Attribute" library="SeleniumLibrary">
+<var>${readonly}</var>
+<arg>${LOC_READONLY}</arg>
+<arg>readonly</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<msg timestamp="20260223 08:31:12.080" level="INFO">${readonly} = true</msg>
+<status status="PASS" starttime="20260223 08:31:12.052" endtime="20260223 08:31:12.080"/>
+</kw>
+<kw name="Should Not Be Empty" library="BuiltIn">
+<arg>${readonly}</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<msg timestamp="20260223 08:31:12.080" level="INFO">Length is 4</msg>
+<status status="PASS" starttime="20260223 08:31:12.080" endtime="20260223 08:31:12.080"/>
+</kw>
+<kw name="Get Value" library="SeleniumLibrary">
+<var>${original}</var>
+<arg>${LOC_READONLY}</arg>
+<doc>Returns the value attribute of the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:12.097" level="INFO">${original} = Readonly input</msg>
+<status status="PASS" starttime="20260223 08:31:12.080" endtime="20260223 08:31:12.098"/>
+</kw>
+<kw name="Run Keyword And Ignore Error" library="BuiltIn">
+<arg>Input Text</arg>
+<arg>${LOC_READONLY}</arg>
+<arg>Test</arg>
+<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${LOC_READONLY}</arg>
+<arg>Test</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:12.098" level="INFO">Typing text 'Test' into text field 'name=my-readonly'.</msg>
+<msg timestamp="20260223 08:31:12.117" level="FAIL">InvalidElementStateException: Message: invalid element state
+  (Session info: chrome=145.0.7632.110)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6b5704435
+	0x7ff6b5704490
+	0x7ff6b549d286
+	0x7ff6b54ed693
+	0x7ff6b55217ca
+	0x7ff6b54eaa46
+	0x7ff6b5545728
+	0x7ff6b54e8e38
+	0x7ff6b54e9d23
+	0x7ff6b59d3b30
+	0x7ff6b59ce3b8
+	0x7ff6b59ee72a
+	0x7ff6b57207e5
+	0x7ff6b572978c
+	0x7ff6b570d794
+	0x7ff6b570d946
+	0x7ff6b56f3457
+	0x7ffd33b5e8d7
+	0x7ffd35bec40c
+</msg>
+<status status="FAIL" starttime="20260223 08:31:12.098" endtime="20260223 08:31:12.118"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:12.098" endtime="20260223 08:31:12.118"/>
+</kw>
+<kw name="Get Value" library="SeleniumLibrary">
+<var>${current}</var>
+<arg>${LOC_READONLY}</arg>
+<doc>Returns the value attribute of the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:12.133" level="INFO">${current} = Readonly input</msg>
+<status status="PASS" starttime="20260223 08:31:12.118" endtime="20260223 08:31:12.133"/>
+</kw>
+<kw name="Should Be Equal" library="BuiltIn">
+<arg>${current}</arg>
+<arg>${original}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" starttime="20260223 08:31:12.133" endtime="20260223 08:31:12.133"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:12.051" endtime="20260223 08:31:12.133"/>
+</kw>
+<kw name="Dropdown Select" library="common01">
+<kw name="Wait and Click ${LOC_DROPDOWN}" library="Utils" sourcename="Wait and Click ${element}">
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20260223 08:31:12.134" endtime="20260223 08:31:12.168"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:12.169" level="INFO">Clicking element 'name=my-select'.</msg>
+<status status="PASS" starttime="20260223 08:31:12.168" endtime="20260223 08:31:12.258"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:12.134" endtime="20260223 08:31:12.258"/>
+</kw>
+<kw name="Select From List By Label" library="SeleniumLibrary">
+<arg>${LOC_DROPDOWN}</arg>
+<arg>${TEXT_DROPDOWN}</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<msg timestamp="20260223 08:31:12.259" level="INFO">Selecting options from selection list 'name=my-select' by label One.</msg>
+<status status="PASS" starttime="20260223 08:31:12.258" endtime="20260223 08:31:12.392"/>
+</kw>
+<kw name="Get Selected List Label" library="SeleniumLibrary">
+<var>${TEXT_SELECTED}</var>
+<arg>${LOC_DROPDOWN}</arg>
+<doc>Returns the label of selected option from selection list ``locator``.</doc>
+<msg timestamp="20260223 08:31:12.457" level="INFO">${TEXT_SELECTED} = One</msg>
+<status status="PASS" starttime="20260223 08:31:12.393" endtime="20260223 08:31:12.457"/>
+</kw>
+<kw name="Should Be Equal" library="BuiltIn">
+<arg>${TEXT_SELECTED}</arg>
+<arg>${TEXT_DROPDOWN}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" starttime="20260223 08:31:12.458" endtime="20260223 08:31:12.458"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:12.134" endtime="20260223 08:31:12.458"/>
+</kw>
+<kw name="Dropdown Datalist" library="common01">
+<arg>${TARGET_TEXT}</arg>
+<kw name="Wait and Click ${LOC_DATALIST}" library="Utils" sourcename="Wait and Click ${element}">
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20260223 08:31:12.459" endtime="20260223 08:31:12.496"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:12.498" level="INFO">Clicking element 'name=my-datalist'.</msg>
+<status status="PASS" starttime="20260223 08:31:12.497" endtime="20260223 08:31:12.596"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:12.459" endtime="20260223 08:31:12.597"/>
+</kw>
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>var input = document.querySelector("input[list='my-options']");</arg>
+<arg>input.value = '${option_value}';</arg>
+<arg>input.dispatchEvent(new Event('input', {bubbles: true}));</arg>
+<arg>input.dispatchEvent(new Event('change', {bubbles: true}));</arg>
+<arg>input.blur();</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20260223 08:31:12.600" level="INFO">Executing JavaScript:
+var input = document.querySelector("input[list='my-options']");input.value = 'Chicago';input.dispatchEvent(new Event('input', {bubbles: true}));input.dispatchEvent(new Event('change', {bubbles: true}));input.blur();
+Without any arguments.</msg>
+<status status="PASS" starttime="20260223 08:31:12.597" endtime="20260223 08:31:12.609"/>
+</kw>
+<kw name="Press Keys" library="SeleniumLibrary">
+<arg>name=my-datalist</arg>
+<arg>TAB</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<msg timestamp="20260223 08:31:12.610" level="INFO">Sending key(s) ('TAB',) to name=my-datalist element.</msg>
+<msg timestamp="20260223 08:31:12.920" level="INFO">Pressing special key TAB to element.</msg>
+<msg timestamp="20260223 08:31:12.920" level="INFO">Releasing special key TAB.</msg>
+<status status="PASS" starttime="20260223 08:31:12.609" endtime="20260223 08:31:12.938"/>
+</kw>
+<kw name="Get Value" library="SeleniumLibrary">
+<var>${value}</var>
+<arg>name=my-datalist</arg>
+<doc>Returns the value attribute of the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:12.959" level="INFO">${value} = Chicago</msg>
+<status status="PASS" starttime="20260223 08:31:12.938" endtime="20260223 08:31:12.959"/>
+</kw>
+<kw name="Should Be Equal" library="BuiltIn">
+<arg>${value}</arg>
+<arg>${option_value}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" starttime="20260223 08:31:12.959" endtime="20260223 08:31:12.959"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:12.458" endtime="20260223 08:31:12.959"/>
+</kw>
+<kw name="Uplode_File" library="common01">
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${LOC_FILE}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20260223 08:31:12.961" endtime="20260223 08:31:12.984"/>
+</kw>
+<kw name="Choose File" library="SeleniumLibrary">
+<arg>${LOC_FILE}</arg>
+<arg>${UPLOAD_FILE}</arg>
+<doc>Inputs the ``file_path`` into the file input field ``locator``.</doc>
+<msg timestamp="20260223 08:31:12.985" level="INFO">Sending C:\Users\Automate\Desktop\TestAutomateQuestion_Peerapat\datatests\data01.png to browser.</msg>
+<status status="PASS" starttime="20260223 08:31:12.985" endtime="20260223 08:31:13.034"/>
+</kw>
+<kw name="Get Value" library="SeleniumLibrary">
+<var>${input_value}</var>
+<arg>${LOC_FILE}</arg>
+<doc>Returns the value attribute of the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:13.057" level="INFO">${input_value} = C:\fakepath\data01.png</msg>
+<status status="PASS" starttime="20260223 08:31:13.035" endtime="20260223 08:31:13.057"/>
+</kw>
+<kw name="Should Not Be Empty" library="BuiltIn">
+<arg>${input_value}</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<msg timestamp="20260223 08:31:13.057" level="INFO">Length is 22</msg>
+<status status="PASS" starttime="20260223 08:31:13.057" endtime="20260223 08:31:13.057"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:12.959" endtime="20260223 08:31:13.057"/>
+</kw>
+<kw name="Checked and checkbox" library="common01">
+<arg>${LOC_CHECKED}</arg>
+<arg>${LOC_DEFAULT_CHECK}</arg>
+<kw name="Run Keyword And Return Status" library="BuiltIn">
+<var>${is_checked}</var>
+<arg>Checkbox Should Be Selected</arg>
+<arg>${uncheck_locator}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<kw name="Checkbox Should Be Selected" library="SeleniumLibrary">
+<arg>${uncheck_locator}</arg>
+<doc>Verifies checkbox ``locator`` is selected/checked.</doc>
+<msg timestamp="20260223 08:31:13.060" level="INFO">Verifying checkbox 'id=my-check-1' is selected.</msg>
+<status status="PASS" starttime="20260223 08:31:13.059" endtime="20260223 08:31:13.107"/>
+</kw>
+<msg timestamp="20260223 08:31:13.107" level="INFO">${is_checked} = True</msg>
+<status status="PASS" starttime="20260223 08:31:13.059" endtime="20260223 08:31:13.107"/>
+</kw>
+<if>
+<branch type="IF" condition="${is_checked}">
+<kw name="Unselect Checkbox" library="SeleniumLibrary">
+<arg>${uncheck_locator}</arg>
+<doc>Removes the selection of checkbox identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:13.108" level="INFO">Unselecting checkbox 'id=my-check-1'.</msg>
+<status status="PASS" starttime="20260223 08:31:13.108" endtime="20260223 08:31:13.205"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:13.107" endtime="20260223 08:31:13.205"/>
+</branch>
+<status status="PASS" starttime="20260223 08:31:13.107" endtime="20260223 08:31:13.206"/>
+</if>
+<kw name="Run Keyword And Return Status" library="BuiltIn">
+<var>${is_checked}</var>
+<arg>Checkbox Should Be Selected</arg>
+<arg>${check_locator}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<kw name="Checkbox Should Be Selected" library="SeleniumLibrary">
+<arg>${check_locator}</arg>
+<doc>Verifies checkbox ``locator`` is selected/checked.</doc>
+<msg timestamp="20260223 08:31:13.207" level="INFO">Verifying checkbox 'id=my-check-2' is selected.</msg>
+<msg timestamp="20260223 08:31:13.265" level="FAIL">Checkbox 'id=my-check-2' should have been selected but was not.</msg>
+<status status="FAIL" starttime="20260223 08:31:13.206" endtime="20260223 08:31:13.266"/>
+</kw>
+<msg timestamp="20260223 08:31:13.266" level="INFO">${is_checked} = False</msg>
+<status status="PASS" starttime="20260223 08:31:13.206" endtime="20260223 08:31:13.266"/>
+</kw>
+<if>
+<branch type="IF" condition="not ${is_checked}">
+<kw name="Select Checkbox" library="SeleniumLibrary">
+<arg>${check_locator}</arg>
+<doc>Selects the checkbox identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:13.267" level="INFO">Selecting checkbox 'id=my-check-2'.</msg>
+<status status="PASS" starttime="20260223 08:31:13.266" endtime="20260223 08:31:13.354"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:13.266" endtime="20260223 08:31:13.354"/>
+</branch>
+<status status="PASS" starttime="20260223 08:31:13.266" endtime="20260223 08:31:13.354"/>
+</if>
+<kw name="Checkbox Should Not Be Selected" library="SeleniumLibrary">
+<arg>${uncheck_locator}</arg>
+<doc>Verifies checkbox ``locator`` is not selected/checked.</doc>
+<msg timestamp="20260223 08:31:13.355" level="INFO">Verifying checkbox 'id=my-check-1' is not selected.</msg>
+<status status="PASS" starttime="20260223 08:31:13.354" endtime="20260223 08:31:13.385"/>
+</kw>
+<kw name="Checkbox Should Be Selected" library="SeleniumLibrary">
+<arg>${check_locator}</arg>
+<doc>Verifies checkbox ``locator`` is selected/checked.</doc>
+<msg timestamp="20260223 08:31:13.386" level="INFO">Verifying checkbox 'id=my-check-2' is selected.</msg>
+<status status="PASS" starttime="20260223 08:31:13.386" endtime="20260223 08:31:13.415"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:13.058" endtime="20260223 08:31:13.415"/>
+</kw>
+<kw name="Verify Default radio" library="common01">
+<arg>${LOC_DEFAULT_RADIO}</arg>
+<arg>${LOC_OTHER_RADIO}</arg>
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<var>${is_default}</var>
+<arg>return document.getElementById('${default_radio_id}').defaultChecked;</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20260223 08:31:13.417" level="INFO">Executing JavaScript:
+return document.getElementById('my-radio-1').defaultChecked;
+Without any arguments.</msg>
+<msg timestamp="20260223 08:31:13.423" level="INFO">${is_default} = True</msg>
+<status status="PASS" starttime="20260223 08:31:13.416" endtime="20260223 08:31:13.423"/>
+</kw>
+<kw name="Should Be True" library="BuiltIn">
+<arg>${is_default}</arg>
+<arg>msg= "${default_radio_id}" ไม่ใช่ Default Radio</arg>
+<doc>Fails if the given condition is not true.</doc>
+<status status="PASS" starttime="20260223 08:31:13.423" endtime="20260223 08:31:13.424"/>
+</kw>
+<kw name="Log" library="BuiltIn">
+<arg>"${default_radio_id}" เป็น Default Radio (defaultChecked = true)</arg>
+<doc>Logs the given message with the given level.</doc>
+<msg timestamp="20260223 08:31:13.424" level="INFO">"my-radio-1" เป็น Default Radio (defaultChecked = true)</msg>
+<status status="PASS" starttime="20260223 08:31:13.424" endtime="20260223 08:31:13.424"/>
+</kw>
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<var>${is_checked}</var>
+<arg>return document.getElementById('${default_radio_id}').checked;</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20260223 08:31:13.425" level="INFO">Executing JavaScript:
+return document.getElementById('my-radio-1').checked;
+Without any arguments.</msg>
+<msg timestamp="20260223 08:31:13.430" level="INFO">${is_checked} = True</msg>
+<status status="PASS" starttime="20260223 08:31:13.424" endtime="20260223 08:31:13.430"/>
+</kw>
+<kw name="Should Be True" library="BuiltIn">
+<arg>${is_checked}</arg>
+<arg>msg= "${default_radio_id}" เป็น Default แต่ไม่ได้ถูกเลือก</arg>
+<doc>Fails if the given condition is not true.</doc>
+<status status="PASS" starttime="20260223 08:31:13.430" endtime="20260223 08:31:13.431"/>
+</kw>
+<kw name="Log" library="BuiltIn">
+<arg>"${default_radio_id}" ถูกเลือกอยู่ (checked = true)</arg>
+<doc>Logs the given message with the given level.</doc>
+<msg timestamp="20260223 08:31:13.431" level="INFO">"my-radio-1" ถูกเลือกอยู่ (checked = true)</msg>
+<status status="PASS" starttime="20260223 08:31:13.431" endtime="20260223 08:31:13.431"/>
+</kw>
+<for flavor="IN">
+<var>${radio_id}</var>
+<value>@{other_radio_ids}</value>
+<iter>
+<var name="${radio_id}">my-radio-2</var>
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<var>${is_checked}</var>
+<arg>return document.getElementById('${radio_id}').checked;</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20260223 08:31:13.433" level="INFO">Executing JavaScript:
+return document.getElementById('my-radio-2').checked;
+Without any arguments.</msg>
+<msg timestamp="20260223 08:31:13.441" level="INFO">${is_checked} = False</msg>
+<status status="PASS" starttime="20260223 08:31:13.433" endtime="20260223 08:31:13.441"/>
+</kw>
+<kw name="Should Not Be True" library="BuiltIn">
+<arg>${is_checked}</arg>
+<arg>msg= "${radio_id}" ไม่ควรถูกเลือก แต่ checked = true</arg>
+<doc>Fails if the given condition is true.</doc>
+<status status="PASS" starttime="20260223 08:31:13.442" endtime="20260223 08:31:13.442"/>
+</kw>
+<kw name="Log" library="BuiltIn">
+<arg>"${radio_id}" ไม่ถูกเลือก (checked = false)</arg>
+<doc>Logs the given message with the given level.</doc>
+<msg timestamp="20260223 08:31:13.443" level="INFO">"my-radio-2" ไม่ถูกเลือก (checked = false)</msg>
+<status status="PASS" starttime="20260223 08:31:13.442" endtime="20260223 08:31:13.443"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:13.433" endtime="20260223 08:31:13.443"/>
+</iter>
+<status status="PASS" starttime="20260223 08:31:13.433" endtime="20260223 08:31:13.443"/>
+</for>
+<status status="PASS" starttime="20260223 08:31:13.415" endtime="20260223 08:31:13.443"/>
+</kw>
+<kw name="Set Color picker" library="common01">
+<kw name="Get Value" library="SeleniumLibrary">
+<var>${initial_color}</var>
+<arg>${LOC_COLOR}</arg>
+<doc>Returns the value attribute of the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:13.467" level="INFO">${initial_color} = #563d7c</msg>
+<status status="PASS" starttime="20260223 08:31:13.444" endtime="20260223 08:31:13.467"/>
+</kw>
+<kw name="Log" library="BuiltIn">
+<arg>Initial color: ${initial_color}</arg>
+<doc>Logs the given message with the given level.</doc>
+<msg timestamp="20260223 08:31:13.467" level="INFO">Initial color: #563d7c</msg>
+<status status="PASS" starttime="20260223 08:31:13.467" endtime="20260223 08:31:13.468"/>
+</kw>
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>document.querySelector("input[type='color']").value = '#ff0000';</arg>
+<arg>document.querySelector("input[type='color']").dispatchEvent(new Event('input', {bubbles: true}));</arg>
+<arg>document.querySelector("input[type='color']").dispatchEvent(new Event('change', {bubbles: true}));</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20260223 08:31:13.469" level="INFO">Executing JavaScript:
+document.querySelector("input[type='color']").value = '#ff0000';document.querySelector("input[type='color']").dispatchEvent(new Event('input', {bubbles: true}));document.querySelector("input[type='color']").dispatchEvent(new Event('change', {bubbles: true}));
+Without any arguments.</msg>
+<status status="PASS" starttime="20260223 08:31:13.468" endtime="20260223 08:31:13.476"/>
+</kw>
+<kw name="Get Value" library="SeleniumLibrary">
+<var>${color_value}</var>
+<arg>${LOC_COLOR}</arg>
+<doc>Returns the value attribute of the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:13.498" level="INFO">${color_value} = #ff0000</msg>
+<status status="PASS" starttime="20260223 08:31:13.476" endtime="20260223 08:31:13.498"/>
+</kw>
+<kw name="Should Be Equal" library="BuiltIn">
+<arg>${color_value}</arg>
+<arg>${TEXT_COLOR}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" starttime="20260223 08:31:13.498" endtime="20260223 08:31:13.498"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:13.443" endtime="20260223 08:31:13.498"/>
+</kw>
+<kw name="Select Date Picker" library="common01">
+<kw name="Press Keys" library="SeleniumLibrary">
+<arg>${LOC_DATE}</arg>
+<arg>${TEXT_DATE}</arg>
+<arg>ESC</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<msg timestamp="20260223 08:31:13.499" level="INFO">Sending key(s) ('02/14/2026', 'ESC') to name=my-date element.</msg>
+<msg timestamp="20260223 08:31:13.817" level="INFO">Sending keys 02/14/2026</msg>
+<msg timestamp="20260223 08:31:13.901" level="INFO">Pressing special key ESCAPE to element.</msg>
+<msg timestamp="20260223 08:31:13.901" level="INFO">Releasing special key ESCAPE.</msg>
+<status status="PASS" starttime="20260223 08:31:13.499" endtime="20260223 08:31:13.911"/>
+</kw>
+<kw name="Get Value" library="SeleniumLibrary">
+<var>${input_date}</var>
+<arg>${LOC_DATE}</arg>
+<doc>Returns the value attribute of the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:13.930" level="INFO">${input_date} = 02/14/2026</msg>
+<status status="PASS" starttime="20260223 08:31:13.911" endtime="20260223 08:31:13.930"/>
+</kw>
+<kw name="Should Be Equal" library="BuiltIn">
+<arg>${input_date}</arg>
+<arg>${TEXT_DATE}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" starttime="20260223 08:31:13.931" endtime="20260223 08:31:13.931"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:13.498" endtime="20260223 08:31:13.931"/>
+</kw>
+<kw name="Slider Example Range" library="common01">
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>var el = document.querySelector("input[name='my-range']");</arg>
+<arg>el.value = el.max;</arg>
+<arg>el.dispatchEvent(new Event('input', {bubbles: true}));</arg>
+<arg>el.dispatchEvent(new Event('change', {bubbles: true}));</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20260223 08:31:13.933" level="INFO">Executing JavaScript:
+var el = document.querySelector("input[name='my-range']");el.value = el.max;el.dispatchEvent(new Event('input', {bubbles: true}));el.dispatchEvent(new Event('change', {bubbles: true}));
+Without any arguments.</msg>
+<status status="PASS" starttime="20260223 08:31:13.932" endtime="20260223 08:31:13.940"/>
+</kw>
+<kw name="Get Value" library="SeleniumLibrary">
+<var>${value}</var>
+<arg>${Loc_EXAMPLE_RANGE}</arg>
+<doc>Returns the value attribute of the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:13.965" level="INFO">${value} = 10</msg>
+<status status="PASS" starttime="20260223 08:31:13.941" endtime="20260223 08:31:13.965"/>
+</kw>
+<kw name="Should Be Equal" library="BuiltIn">
+<arg>${value}</arg>
+<arg>10</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" starttime="20260223 08:31:13.965" endtime="20260223 08:31:13.965"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:13.932" endtime="20260223 08:31:13.965"/>
+</kw>
+<kw name="Click Submit Button and Verify After Submit" library="common01">
+<kw name="Wait and Click ${LOC_SUBMIT}" library="Utils" sourcename="Wait and Click ${element}">
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20260223 08:31:13.968" endtime="20260223 08:31:13.990"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:13.991" level="INFO">Clicking element 'xpath=//button[contains(@class,'btn-outline-primary')]'.</msg>
+<status status="PASS" starttime="20260223 08:31:13.990" endtime="20260223 08:31:14.404"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:13.966" endtime="20260223 08:31:14.405"/>
+</kw>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${LOC_RECEIVED}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20260223 08:31:14.405" endtime="20260223 08:31:14.430"/>
+</kw>
+<kw name="Get Time" library="BuiltIn">
+<var>${timestamp}</var>
+<arg>epoch</arg>
+<doc>Returns the given time in the requested format.</doc>
+<msg timestamp="20260223 08:31:14.431" level="INFO">${timestamp} = 1771810274</msg>
+<status status="PASS" starttime="20260223 08:31:14.430" endtime="20260223 08:31:14.431"/>
+</kw>
+<kw name="Capture Page Screenshot" library="SeleniumLibrary">
+<arg>${EXECDIR}${/}results${/}iamgetest_${timestamp}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<msg timestamp="20260223 08:31:14.533" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="results/iamgetest_1771810274.png"&gt;&lt;img src="results/iamgetest_1771810274.png" width="800px"&gt;&lt;/a&gt;</msg>
+<status status="PASS" starttime="20260223 08:31:14.431" endtime="20260223 08:31:14.533"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:13.966" endtime="20260223 08:31:14.533"/>
+</kw>
+<kw name="Close Browser" library="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" starttime="20260223 08:31:14.533" endtime="20260223 08:31:16.918"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:08.102" endtime="20260223 08:31:16.918"/>
+</test>
+<status status="PASS" starttime="20260223 08:31:07.874" endtime="20260223 08:31:16.920"/>
+</suite>
+<suite id="s1-s2" name="TestQuestion02" source="C:\Users\Automate\Desktop\TestAutomateQuestion_Peerapat\tests\TestQuestion02.robot">
+<test id="s1-s2-t1" name="Test Question 02" line="6">
+<kw name="Open Browsers" library="Utils">
+<arg>${URL_demoqa}</arg>
+<kw name="Open Browser" library="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<msg timestamp="20260223 08:31:16.938" level="INFO">Opening browser 'chrome' to base url 'https://demoqa.com/'.</msg>
+<status status="PASS" starttime="20260223 08:31:16.937" endtime="20260223 08:31:21.633"/>
+</kw>
+<kw name="Maximize Browser Window" library="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" starttime="20260223 08:31:21.633" endtime="20260223 08:31:21.681"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:16.936" endtime="20260223 08:31:21.682"/>
+</kw>
+<kw name="Verify the table contains 3 rows" library="common02">
+<kw name="Wait and Click ${LOC_Click_Element}" library="Utils" sourcename="Wait and Click ${element}">
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20260223 08:31:21.686" endtime="20260223 08:31:21.740"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:21.741" level="INFO">Clicking element '//div[@class='home-body']//a[1]'.</msg>
+<status status="PASS" starttime="20260223 08:31:21.740" endtime="20260223 08:31:21.935"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:21.683" endtime="20260223 08:31:21.935"/>
+</kw>
+<kw name="Wait and Click ${LOC_Click_Webtable}" library="Utils" sourcename="Wait and Click ${element}">
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20260223 08:31:21.936" endtime="20260223 08:31:22.186"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:22.187" level="INFO">Clicking element 'xpath=//span[normalize-space()='Web Tables']'.</msg>
+<status status="PASS" starttime="20260223 08:31:22.187" endtime="20260223 08:31:22.637"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:21.935" endtime="20260223 08:31:22.637"/>
+</kw>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${LOC_Btn_Add}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20260223 08:31:22.638" endtime="20260223 08:31:22.837"/>
+</kw>
+<kw name="Get Element Count" library="SeleniumLibrary">
+<var>${row_count}</var>
+<arg>${LOC_TABLE_ROWS}</arg>
+<doc>Returns the number of elements matching ``locator``.</doc>
+<msg timestamp="20260223 08:31:23.011" level="INFO">${row_count} = 3</msg>
+<status status="PASS" starttime="20260223 08:31:22.837" endtime="20260223 08:31:23.011"/>
+</kw>
+<kw name="Should Be Equal As Integers" library="BuiltIn">
+<arg>${row_count}</arg>
+<arg>3</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<msg timestamp="20260223 08:31:23.012" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<status status="PASS" starttime="20260223 08:31:23.011" endtime="20260223 08:31:23.012"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:21.683" endtime="20260223 08:31:23.012"/>
+</kw>
+<kw name="Loop through all rows and verify every Email" library="common02">
+<kw name="Get WebElements" library="SeleniumLibrary">
+<var>@{emails}</var>
+<arg>${LOC_TBODY_ROWD}</arg>
+<doc>Returns a list of WebElement objects matching the ``locator``.</doc>
+<msg timestamp="20260223 08:31:23.052" level="INFO">@{emails} = [ &lt;selenium.webdriver.remote.webelement.WebElement (session="815601bcb1ea75d7feb0fc0e63df6a48", element="f.AADEA5CE87A200E911D6EA34F0DA4D05.d.33A4AAB520486D5CA6F01953A56147CA.e.38")&gt; | &lt;selenium.webdr...</msg>
+<status status="PASS" starttime="20260223 08:31:23.013" endtime="20260223 08:31:23.052"/>
+</kw>
+<for flavor="IN">
+<var>${email_element}</var>
+<value>@{emails}</value>
+<iter>
+<var name="${email_element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="815601bcb1ea75d7feb0fc0e63df6a48", element="f.AADEA5CE87A200E911D6EA34F0DA4D05.d.33A4AAB520486D5CA6F01953A56147CA.e.38")&gt;</var>
+<kw name="Get Text" library="SeleniumLibrary">
+<var>${email}</var>
+<arg>${email_element}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:23.078" level="INFO">${email} = cierra@example.com</msg>
+<status status="PASS" starttime="20260223 08:31:23.052" endtime="20260223 08:31:23.080"/>
+</kw>
+<kw name="Should End With" library="BuiltIn">
+<arg>${email}</arg>
+<arg>${TEXT_CHACK_EMAIL}</arg>
+<doc>Fails if the string ``str1`` does not end with the string ``str2``.</doc>
+<status status="PASS" starttime="20260223 08:31:23.080" endtime="20260223 08:31:23.080"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:23.052" endtime="20260223 08:31:23.080"/>
+</iter>
+<iter>
+<var name="${email_element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="815601bcb1ea75d7feb0fc0e63df6a48", element="f.AADEA5CE87A200E911D6EA34F0DA4D05.d.33A4AAB520486D5CA6F01953A56147CA.e.39")&gt;</var>
+<kw name="Get Text" library="SeleniumLibrary">
+<var>${email}</var>
+<arg>${email_element}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:23.089" level="INFO">${email} = alden@example.com</msg>
+<status status="PASS" starttime="20260223 08:31:23.080" endtime="20260223 08:31:23.089"/>
+</kw>
+<kw name="Should End With" library="BuiltIn">
+<arg>${email}</arg>
+<arg>${TEXT_CHACK_EMAIL}</arg>
+<doc>Fails if the string ``str1`` does not end with the string ``str2``.</doc>
+<status status="PASS" starttime="20260223 08:31:23.089" endtime="20260223 08:31:23.090"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:23.080" endtime="20260223 08:31:23.090"/>
+</iter>
+<iter>
+<var name="${email_element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="815601bcb1ea75d7feb0fc0e63df6a48", element="f.AADEA5CE87A200E911D6EA34F0DA4D05.d.33A4AAB520486D5CA6F01953A56147CA.e.40")&gt;</var>
+<kw name="Get Text" library="SeleniumLibrary">
+<var>${email}</var>
+<arg>${email_element}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:23.203" level="INFO">${email} = kierra@example.com</msg>
+<status status="PASS" starttime="20260223 08:31:23.090" endtime="20260223 08:31:23.203"/>
+</kw>
+<kw name="Should End With" library="BuiltIn">
+<arg>${email}</arg>
+<arg>${TEXT_CHACK_EMAIL}</arg>
+<doc>Fails if the string ``str1`` does not end with the string ``str2``.</doc>
+<status status="PASS" starttime="20260223 08:31:23.203" endtime="20260223 08:31:23.204"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:23.090" endtime="20260223 08:31:23.205"/>
+</iter>
+<status status="PASS" starttime="20260223 08:31:23.052" endtime="20260223 08:31:23.205"/>
+</for>
+<status status="PASS" starttime="20260223 08:31:23.012" endtime="20260223 08:31:23.205"/>
+</kw>
+<kw name="Add 1 new record" library="common02">
+<kw name="Wait and Click ${LOC_Btn_Add}" library="Utils" sourcename="Wait and Click ${element}">
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20260223 08:31:23.209" endtime="20260223 08:31:23.247"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:23.249" level="INFO">Clicking element '//button[@id='addNewRecordButton']'.</msg>
+<status status="PASS" starttime="20260223 08:31:23.248" endtime="20260223 08:31:23.862"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:23.207" endtime="20260223 08:31:23.862"/>
+</kw>
+<kw name="Wait ${LOC_INPUT_FIRST_NAME} and input text ${TEXT_FIRST_NAME}" library="Utils" sourcename="Wait ${element} and input text ${text}">
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20260223 08:31:23.863" endtime="20260223 08:31:23.900"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${element}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:23.901" level="INFO">Typing text 'Peerapat' into text field 'id=firstName'.</msg>
+<status status="PASS" starttime="20260223 08:31:23.900" endtime="20260223 08:31:24.102"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:23.863" endtime="20260223 08:31:24.102"/>
+</kw>
+<kw name="Wait ${LOC_INPUT_LAST_NAME} and input text ${TEXT_LAST_NAME}" library="Utils" sourcename="Wait ${element} and input text ${text}">
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20260223 08:31:24.103" endtime="20260223 08:31:24.147"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${element}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:24.148" level="INFO">Typing text 'Limsroypeth' into text field 'id=lastName'.</msg>
+<status status="PASS" starttime="20260223 08:31:24.147" endtime="20260223 08:31:24.310"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:24.103" endtime="20260223 08:31:24.311"/>
+</kw>
+<kw name="Wait ${LOC_INPUT_EMAIL} and input text ${TEXT_INPUT_EMAIL}" library="Utils" sourcename="Wait ${element} and input text ${text}">
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20260223 08:31:24.312" endtime="20260223 08:31:24.338"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${element}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:24.339" level="INFO">Typing text 'Peerapatpl01@example.com' into text field 'id=userEmail'.</msg>
+<status status="PASS" starttime="20260223 08:31:24.338" endtime="20260223 08:31:24.489"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:24.311" endtime="20260223 08:31:24.489"/>
+</kw>
+<kw name="Wait ${LOC_INPUT_AGE} and input text ${TEXT_INPUT_AGE}" library="Utils" sourcename="Wait ${element} and input text ${text}">
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20260223 08:31:24.490" endtime="20260223 08:31:24.514"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${element}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:24.515" level="INFO">Typing text '24' into text field 'id=age'.</msg>
+<status status="PASS" starttime="20260223 08:31:24.514" endtime="20260223 08:31:24.624"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:24.489" endtime="20260223 08:31:24.624"/>
+</kw>
+<kw name="Wait ${LOC_INPUT_SALARY} and input text ${TEXT_INPUT_SALARY}" library="Utils" sourcename="Wait ${element} and input text ${text}">
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20260223 08:31:24.625" endtime="20260223 08:31:24.653"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${element}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:24.654" level="INFO">Typing text '30000' into text field 'id=salary'.</msg>
+<status status="PASS" starttime="20260223 08:31:24.653" endtime="20260223 08:31:24.766"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:24.624" endtime="20260223 08:31:24.766"/>
+</kw>
+<kw name="Wait ${LOC_INPUT_DEPARTMENT} and input text ${TEXT_INPUT_DEPARTMENT}" library="Utils" sourcename="Wait ${element} and input text ${text}">
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20260223 08:31:24.767" endtime="20260223 08:31:24.804"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${element}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:24.805" level="INFO">Typing text 'AutoamteAIS' into text field 'id=department'.</msg>
+<status status="PASS" starttime="20260223 08:31:24.804" endtime="20260223 08:31:24.933"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:24.766" endtime="20260223 08:31:24.933"/>
+</kw>
+<kw name="Wait and Click ${LOC_Btn_Submit}" library="Utils" sourcename="Wait and Click ${element}">
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20260223 08:31:24.934" endtime="20260223 08:31:24.953"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:24.955" level="INFO">Clicking element '//button[@id='submit']'.</msg>
+<status status="PASS" starttime="20260223 08:31:24.955" endtime="20260223 08:31:25.047"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:24.933" endtime="20260223 08:31:25.047"/>
+</kw>
+<kw name="Log To Console" library="BuiltIn">
+<arg>${TEXT_INPUT_EMAIL}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" starttime="20260223 08:31:25.048" endtime="20260223 08:31:25.048"/>
+</kw>
+<kw name="Element Should Be Visible" library="SeleniumLibrary">
+<arg>xpath=//table//td[text()='${TEXT_INPUT_EMAIL}']</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<msg timestamp="20260223 08:31:25.099" level="INFO">Element 'xpath=//table//td[text()='Peerapatpl01@example.com']' is displayed.</msg>
+<status status="PASS" starttime="20260223 08:31:25.048" endtime="20260223 08:31:25.099"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:23.206" endtime="20260223 08:31:25.099"/>
+</kw>
+<kw name="Verify Record Matches" library="common02">
+<arg>${TEXT_FIRST_NAME}</arg>
+<arg>${TEXT_LAST_NAME}</arg>
+<arg>${TEXT_INPUT_EMAIL}</arg>
+<arg>${TEXT_INPUT_AGE}</arg>
+<arg>${TEXT_INPUT_SALARY}</arg>
+<arg>${TEXT_INPUT_DEPARTMENT}</arg>
+<kw name="Wait ${LOC_SEARCH_BOX} and input text ${TEXT_INPUT_EMAIL}" library="Utils" sourcename="Wait ${element} and input text ${text}">
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20260223 08:31:25.102" endtime="20260223 08:31:25.142"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${element}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:25.145" level="INFO">Typing text 'Peerapatpl01@example.com' into text field '//input[@id='searchBox']'.</msg>
+<status status="PASS" starttime="20260223 08:31:25.143" endtime="20260223 08:31:25.359"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:25.102" endtime="20260223 08:31:25.359"/>
+</kw>
+<kw name="Get Text" library="SeleniumLibrary">
+<var>${actual_first}</var>
+<arg>${LOC_TBODY_ROWA}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:25.388" level="INFO">${actual_first} = Peerapat</msg>
+<status status="PASS" starttime="20260223 08:31:25.359" endtime="20260223 08:31:25.388"/>
+</kw>
+<kw name="Get Text" library="SeleniumLibrary">
+<var>${actual_last}</var>
+<arg>${LOC_TBODY_ROWB}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:25.409" level="INFO">${actual_last} = Limsroypeth</msg>
+<status status="PASS" starttime="20260223 08:31:25.388" endtime="20260223 08:31:25.409"/>
+</kw>
+<kw name="Get Text" library="SeleniumLibrary">
+<var>${actual_age}</var>
+<arg>${LOC_TBODY_ROWC}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:25.439" level="INFO">${actual_age} = 24</msg>
+<status status="PASS" starttime="20260223 08:31:25.410" endtime="20260223 08:31:25.441"/>
+</kw>
+<kw name="Get Text" library="SeleniumLibrary">
+<var>${actual_email}</var>
+<arg>${LOC_TBODY_ROWD}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:25.456" level="INFO">${actual_email} = Peerapatpl01@example.com</msg>
+<status status="PASS" starttime="20260223 08:31:25.441" endtime="20260223 08:31:25.456"/>
+</kw>
+<kw name="Get Text" library="SeleniumLibrary">
+<var>${actual_salary}</var>
+<arg>${LOC_TBODY_ROWE}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:25.474" level="INFO">${actual_salary} = 30000</msg>
+<status status="PASS" starttime="20260223 08:31:25.456" endtime="20260223 08:31:25.474"/>
+</kw>
+<kw name="Get Text" library="SeleniumLibrary">
+<var>${actual_dept}</var>
+<arg>${LOC_TBODY_ROWF}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:25.493" level="INFO">${actual_dept} = AutoamteAIS</msg>
+<status status="PASS" starttime="20260223 08:31:25.474" endtime="20260223 08:31:25.493"/>
+</kw>
+<kw name="Should Be Equal" library="BuiltIn">
+<arg>${actual_first}</arg>
+<arg>${first}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" starttime="20260223 08:31:25.493" endtime="20260223 08:31:25.493"/>
+</kw>
+<kw name="Should Be Equal" library="BuiltIn">
+<arg>${actual_last}</arg>
+<arg>${last}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" starttime="20260223 08:31:25.493" endtime="20260223 08:31:25.494"/>
+</kw>
+<kw name="Should Be Equal" library="BuiltIn">
+<arg>${actual_email}</arg>
+<arg>${email}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" starttime="20260223 08:31:25.494" endtime="20260223 08:31:25.494"/>
+</kw>
+<kw name="Should Be Equal" library="BuiltIn">
+<arg>${actual_age}</arg>
+<arg>${age}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" starttime="20260223 08:31:25.494" endtime="20260223 08:31:25.494"/>
+</kw>
+<kw name="Should Be Equal" library="BuiltIn">
+<arg>${actual_salary}</arg>
+<arg>${salary}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" starttime="20260223 08:31:25.495" endtime="20260223 08:31:25.495"/>
+</kw>
+<kw name="Should Be Equal" library="BuiltIn">
+<arg>${actual_dept}</arg>
+<arg>${dept}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" starttime="20260223 08:31:25.495" endtime="20260223 08:31:25.495"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:25.100" endtime="20260223 08:31:25.495"/>
+</kw>
+<kw name="Clear the search filter" library="common02">
+<kw name="Wait and Click ${LOC_SEARCH_BOX}" library="Utils" sourcename="Wait and Click ${element}">
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20260223 08:31:25.496" endtime="20260223 08:31:25.511"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:25.512" level="INFO">Clicking element '//input[@id='searchBox']'.</msg>
+<status status="PASS" starttime="20260223 08:31:25.511" endtime="20260223 08:31:25.583"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:25.496" endtime="20260223 08:31:25.583"/>
+</kw>
+<kw name="Get WebElement" library="SeleniumLibrary">
+<var>${element}</var>
+<arg>${LOC_SEARCH_BOX}</arg>
+<doc>Returns the first WebElement matching the given ``locator``.</doc>
+<msg timestamp="20260223 08:31:25.612" level="INFO">${element} = &lt;selenium.webdriver.remote.webelement.WebElement (session="815601bcb1ea75d7feb0fc0e63df6a48", element="f.AADEA5CE87A200E911D6EA34F0DA4D05.d.33A4AAB520486D5CA6F01953A56147CA.e.31")&gt;</msg>
+<status status="PASS" starttime="20260223 08:31:25.583" endtime="20260223 08:31:25.612"/>
+</kw>
+<kw name="Execute Javascript" library="SeleniumLibrary">
+<arg>var nativeInputValueSetter = Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, 'value').set;</arg>
+<arg>nativeInputValueSetter.call(arguments[0], '');</arg>
+<arg>arguments[0].dispatchEvent(new Event('input', { bubbles: true }));</arg>
+<arg>ARGUMENTS</arg>
+<arg>${element}</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<msg timestamp="20260223 08:31:25.614" level="INFO">Executing JavaScript:
+var nativeInputValueSetter = Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, 'value').set;nativeInputValueSetter.call(arguments[0], '');arguments[0].dispatchEvent(new Event('input', { bubbles: true }));
+By using argument:
+'&lt;selenium.webdriver.remote.webelement.WebElement (session="815601bcb1ea75d7feb0fc0e63df6a48", element="f.AADEA5CE87A200E911D6EA34F0DA4D05.d.33A4AAB520486D5CA6F01953A56147CA.e.31")&gt;'</msg>
+<status status="PASS" starttime="20260223 08:31:25.612" endtime="20260223 08:31:25.630"/>
+</kw>
+<kw name="Get Value" library="SeleniumLibrary">
+<var>${value}</var>
+<arg>${LOC_SEARCH_BOX}</arg>
+<doc>Returns the value attribute of the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:25.667" level="INFO">${value} = </msg>
+<status status="PASS" starttime="20260223 08:31:25.630" endtime="20260223 08:31:25.667"/>
+</kw>
+<kw name="Log To Console" library="BuiltIn">
+<arg>Search box after clear: '${value}'</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" starttime="20260223 08:31:25.667" endtime="20260223 08:31:25.667"/>
+</kw>
+<kw name="Should Be Empty" library="BuiltIn">
+<arg>${value}</arg>
+<doc>Verifies that the given item is empty.</doc>
+<msg timestamp="20260223 08:31:25.669" level="INFO">Length is 0</msg>
+<status status="PASS" starttime="20260223 08:31:25.669" endtime="20260223 08:31:25.669"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:25.496" endtime="20260223 08:31:25.669"/>
+</kw>
+<kw name="Loop through the table and check Age" library="common02">
+<kw name="Get Element Count" library="SeleniumLibrary">
+<var>${rows}</var>
+<arg>xpath=//table//tbody/tr</arg>
+<doc>Returns the number of elements matching ``locator``.</doc>
+<msg timestamp="20260223 08:31:25.688" level="INFO">${rows} = 4</msg>
+<status status="PASS" starttime="20260223 08:31:25.670" endtime="20260223 08:31:25.688"/>
+</kw>
+<for flavor="IN RANGE">
+<var>${i}</var>
+<value>1</value>
+<value>${rows}+1</value>
+<iter>
+<var name="${i}">1</var>
+<kw name="Get Text" library="SeleniumLibrary">
+<var>${age}</var>
+<arg>xpath=//table//tbody/tr[${i}]/td[3]</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:25.713" level="INFO">${age} = 39</msg>
+<status status="PASS" starttime="20260223 08:31:25.689" endtime="20260223 08:31:25.713"/>
+</kw>
+<if>
+<branch type="IF" condition="'${age}' == '45'">
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>xpath=//table//tbody/tr[td[3]='45']//span[contains(@id,'delete-record')]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20260223 08:31:25.714" endtime="20260223 08:31:25.714"/>
+</kw>
+<break>
+<status status="NOT RUN" starttime="20260223 08:31:25.714" endtime="20260223 08:31:25.714"/>
+</break>
+<status status="NOT RUN" starttime="20260223 08:31:25.714" endtime="20260223 08:31:25.714"/>
+</branch>
+<status status="PASS" starttime="20260223 08:31:25.713" endtime="20260223 08:31:25.714"/>
+</if>
+<status status="PASS" starttime="20260223 08:31:25.688" endtime="20260223 08:31:25.714"/>
+</iter>
+<iter>
+<var name="${i}">2</var>
+<kw name="Get Text" library="SeleniumLibrary">
+<var>${age}</var>
+<arg>xpath=//table//tbody/tr[${i}]/td[3]</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:25.734" level="INFO">${age} = 45</msg>
+<status status="PASS" starttime="20260223 08:31:25.714" endtime="20260223 08:31:25.734"/>
+</kw>
+<if>
+<branch type="IF" condition="'${age}' == '45'">
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>xpath=//table//tbody/tr[td[3]='45']//span[contains(@id,'delete-record')]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20260223 08:31:25.735" level="INFO">Clicking element 'xpath=//table//tbody/tr[td[3]='45']//span[contains(@id,'delete-record')]'.</msg>
+<status status="PASS" starttime="20260223 08:31:25.734" endtime="20260223 08:31:25.800"/>
+</kw>
+<break>
+<status status="PASS" starttime="20260223 08:31:25.800" endtime="20260223 08:31:25.801"/>
+</break>
+<status status="PASS" starttime="20260223 08:31:25.734" endtime="20260223 08:31:25.801"/>
+</branch>
+<status status="PASS" starttime="20260223 08:31:25.734" endtime="20260223 08:31:25.801"/>
+</if>
+<status status="PASS" starttime="20260223 08:31:25.714" endtime="20260223 08:31:25.801"/>
+</iter>
+<status status="PASS" starttime="20260223 08:31:25.688" endtime="20260223 08:31:25.801"/>
+</for>
+<status status="PASS" starttime="20260223 08:31:25.669" endtime="20260223 08:31:25.801"/>
+</kw>
+<kw name="Close Browser" library="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" starttime="20260223 08:31:25.801" endtime="20260223 08:31:28.297"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:16.936" endtime="20260223 08:31:28.298"/>
+</test>
+<status status="PASS" starttime="20260223 08:31:16.922" endtime="20260223 08:31:28.299"/>
+</suite>
+<suite id="s1-s3" name="TestQuestion03" source="C:\Users\Automate\Desktop\TestAutomateQuestion_Peerapat\tests\TestQuestion03.robot">
+<test id="s1-s3-t1" name="TC1 - Create Post (POST)" line="8">
+<kw name="Create Session" library="RequestsLibrary">
+<arg>json</arg>
+<arg>${BASE_URL}</arg>
+<arg>verify=True</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<msg timestamp="20260223 08:31:28.486" level="INFO">Creating Session using : alias=json, url=https://jsonplaceholder.typicode.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=True,                     debug=0 </msg>
+<status status="PASS" starttime="20260223 08:31:28.484" endtime="20260223 08:31:28.486"/>
+</kw>
+<kw name="Create Dictionary" library="BuiltIn">
+<var>${body}</var>
+<arg>firstName=John</arg>
+<arg>lastName=Parker</arg>
+<arg>email=john_pk@gmail.com</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<msg timestamp="20260223 08:31:28.487" level="INFO">${body} = {'firstName': 'John', 'lastName': 'Parker', 'email': 'john_pk@gmail.com'}</msg>
+<status status="PASS" starttime="20260223 08:31:28.486" endtime="20260223 08:31:28.487"/>
+</kw>
+<kw name="POST On Session" library="RequestsLibrary">
+<var>${response}</var>
+<arg>json</arg>
+<arg>${POSTS}</arg>
+<arg>json=${body}</arg>
+<doc>Sends a POST request on a previously created HTTP Session.</doc>
+<msg timestamp="20260223 08:31:28.860" level="INFO">POST Request : url=https://jsonplaceholder.typicode.com/posts 
+ path_url=/posts 
+ headers={'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '73', 'Content-Type': 'application/json'} 
+ body=b'{"firstName": "John", "lastName": "Parker", "email": "john_pk@gmail.com"}' 
+ </msg>
+<msg timestamp="20260223 08:31:28.860" level="INFO">POST Response : url=https://jsonplaceholder.typicode.com/posts 
+ status=201, reason=Created 
+ headers={'Date': 'Mon, 23 Feb 2026 01:25:18 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '94', 'Connection': 'keep-alive', 'access-control-allow-credentials': 'true', 'access-control-expose-headers': 'Location', 'Cache-Control': 'no-cache', 'etag': 'W/"5e-Eh5yvwHIUZ6ia/gWD5jIiWJgQsk"', 'expires': '-1', 'location': 'https://jsonplaceholder.typicode.com/posts/101', 'nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'pragma': 'no-cache', 'report-to': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=UjrTJz38RyRYWvpacMK7gMg8CjwvXDyVDEpMCnUO%2FHU%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1771809918"}],"max_age":3600}', 'reporting-endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=UjrTJz38RyRYWvpacMK7gMg8CjwvXDyVDEpMCnUO%2FHU%3D&amp;sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&amp;ts=1771809918"', 'Server': 'cloudflare', 'vary': 'Origin, X-HTTP-Method-Override, Accept-Encoding', 'via': '2.0 heroku-router', 'x-content-type-options': 'nosniff', 'x-powered-by': 'Express', 'x-ratelimit-limit': '1000', 'x-ratelimit-remaining': '999', 'x-ratelimit-reset': '1771809957', 'cf-cache-status': 'DYNAMIC', 'CF-RAY': '9d22edb4adaadf69-SIN', 'alt-svc': 'h3=":443"; ma=86400'} 
+ body={
+  "firstName": "John",
+  "lastName": "Parker",
+  "email": "john_pk@gmail.com",
+  "id": 101
+} 
+ </msg>
+<msg timestamp="20260223 08:31:28.861" level="INFO">${response} = &lt;Response [201]&gt;</msg>
+<status status="PASS" starttime="20260223 08:31:28.487" endtime="20260223 08:31:28.861"/>
+</kw>
+<kw name="Should Be Equal As Integers" library="BuiltIn">
+<arg>${response.status_code}</arg>
+<arg>201</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<msg timestamp="20260223 08:31:28.863" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<status status="PASS" starttime="20260223 08:31:28.861" endtime="20260223 08:31:28.863"/>
+</kw>
+<kw name="Should Be Equal" library="BuiltIn">
+<arg>${response.reason}</arg>
+<arg>Created</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" starttime="20260223 08:31:28.863" endtime="20260223 08:31:28.865"/>
+</kw>
+<kw name="Set Variable" library="BuiltIn">
+<var>${res_json}</var>
+<arg>${response.json()}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<msg timestamp="20260223 08:31:28.867" level="INFO">${res_json} = {'firstName': 'John', 'lastName': 'Parker', 'email': 'john_pk@gmail.com', 'id': 101}</msg>
+<status status="PASS" starttime="20260223 08:31:28.865" endtime="20260223 08:31:28.867"/>
+</kw>
+<kw name="Dictionary Should Contain Key" library="Collections">
+<arg>${res_json}</arg>
+<arg>firstName</arg>
+<doc>Fails if ``key`` is not found from ``dictionary``.</doc>
+<status status="PASS" starttime="20260223 08:31:28.867" endtime="20260223 08:31:28.867"/>
+</kw>
+<kw name="Dictionary Should Contain Key" library="Collections">
+<arg>${res_json}</arg>
+<arg>lastName</arg>
+<doc>Fails if ``key`` is not found from ``dictionary``.</doc>
+<status status="PASS" starttime="20260223 08:31:28.867" endtime="20260223 08:31:28.868"/>
+</kw>
+<kw name="Dictionary Should Contain Key" library="Collections">
+<arg>${res_json}</arg>
+<arg>email</arg>
+<doc>Fails if ``key`` is not found from ``dictionary``.</doc>
+<status status="PASS" starttime="20260223 08:31:28.868" endtime="20260223 08:31:28.868"/>
+</kw>
+<kw name="Should Be Equal As Integers" library="BuiltIn">
+<arg>${res_json}[id]</arg>
+<arg>101</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<msg timestamp="20260223 08:31:28.870" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<status status="PASS" starttime="20260223 08:31:28.868" endtime="20260223 08:31:28.870"/>
+</kw>
+<doc>Verify Create Post API</doc>
+<status status="PASS" starttime="20260223 08:31:28.484" endtime="20260223 08:31:28.870"/>
+</test>
+<test id="s1-s3-t2" name="TC2 - Get Post by ID" line="29">
+<kw name="Create Session" library="RequestsLibrary">
+<arg>json</arg>
+<arg>${BASE_URL}</arg>
+<arg>verify=True</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<msg timestamp="20260223 08:31:28.871" level="INFO">Creating Session using : alias=json, url=https://jsonplaceholder.typicode.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=True,                     debug=0 </msg>
+<status status="PASS" starttime="20260223 08:31:28.871" endtime="20260223 08:31:28.872"/>
+</kw>
+<kw name="GET On Session" library="RequestsLibrary">
+<var>${response}</var>
+<arg>json</arg>
+<arg>${POST_ID_1}</arg>
+<doc>Sends a GET request on a previously created HTTP Session.</doc>
+<msg timestamp="20260223 08:31:29.041" level="INFO">GET Request : url=https://jsonplaceholder.typicode.com/posts/1 
+ path_url=/posts/1 
+ headers={'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive'} 
+ body=None 
+ </msg>
+<msg timestamp="20260223 08:31:29.041" level="INFO">GET Response : url=https://jsonplaceholder.typicode.com/posts/1 
+ status=200, reason=OK 
+ headers={'Date': 'Mon, 23 Feb 2026 01:25:18 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'access-control-allow-credentials': 'true', 'Cache-Control': 'max-age=43200', 'etag': 'W/"124-yiKdLzqO5gfBrJFrcdJ8Yq0LGnU"', 'expires': '-1', 'nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'pragma': 'no-cache', 'report-to': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=fYWdnEf0DmCzgr0VsN5e6AtGFTukaisQ17mn0sPpnh8%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1769696362"}],"max_age":3600}', 'reporting-endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=fYWdnEf0DmCzgr0VsN5e6AtGFTukaisQ17mn0sPpnh8%3D&amp;sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&amp;ts=1769696362"', 'Server': 'cloudflare', 'vary': 'Origin, Accept-Encoding', 'via': '2.0 heroku-router', 'x-content-type-options': 'nosniff', 'x-powered-by': 'Express', 'x-ratelimit-limit': '1000', 'x-ratelimit-remaining': '999', 'x-ratelimit-reset': '1769696416', 'Age': '13809', 'cf-cache-status': 'HIT', 'Content-Encoding': 'gzip', 'CF-RAY': '9d22edb708359fec-SIN', 'alt-svc': 'h3=":443"; ma=86400'} 
+ body={
+  "userId": 1,
+  "id": 1,
+  "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+  "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+} 
+ </msg>
+<msg timestamp="20260223 08:31:29.041" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<status status="PASS" starttime="20260223 08:31:28.872" endtime="20260223 08:31:29.041"/>
+</kw>
+<kw name="Should Be Equal As Integers" library="BuiltIn">
+<arg>${response.status_code}</arg>
+<arg>200</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<msg timestamp="20260223 08:31:29.043" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<status status="PASS" starttime="20260223 08:31:29.042" endtime="20260223 08:31:29.043"/>
+</kw>
+<kw name="Set Variable" library="BuiltIn">
+<var>${res_json}</var>
+<arg>${response.json()}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<msg timestamp="20260223 08:31:29.045" level="INFO">${res_json} = {'userId': 1, 'id': 1, 'title': 'sunt aut facere repellat provident occaecati excepturi optio reprehenderit', 'body': 'quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit...</msg>
+<status status="PASS" starttime="20260223 08:31:29.044" endtime="20260223 08:31:29.045"/>
+</kw>
+<kw name="Create Dictionary" library="BuiltIn">
+<var>${schema}</var>
+<arg>type = object</arg>
+<arg>properties = ${None}</arg>
+<arg>required = ${None}</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<msg timestamp="20260223 08:31:29.046" level="INFO">${schema} = {'type ': ' object', 'properties ': ' None', 'required ': ' None'}</msg>
+<status status="PASS" starttime="20260223 08:31:29.046" endtime="20260223 08:31:29.046"/>
+</kw>
+<kw name="Create Dictionary" library="BuiltIn">
+<var>${properties}</var>
+<arg>userId = ${None}</arg>
+<arg>id = ${None}</arg>
+<arg>title = ${None}</arg>
+<arg>body = ${None}</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<msg timestamp="20260223 08:31:29.047" level="INFO">${properties} = {'userId ': ' None', 'id ': ' None', 'title ': ' None', 'body ': ' None'}</msg>
+<status status="PASS" starttime="20260223 08:31:29.047" endtime="20260223 08:31:29.047"/>
+</kw>
+<kw name="Create Dictionary" library="BuiltIn">
+<var>${userId_schema}</var>
+<arg>type=integer</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<msg timestamp="20260223 08:31:29.048" level="INFO">${userId_schema} = {'type': 'integer'}</msg>
+<status status="PASS" starttime="20260223 08:31:29.048" endtime="20260223 08:31:29.048"/>
+</kw>
+<kw name="Create Dictionary" library="BuiltIn">
+<var>${id_schema}</var>
+<arg>type=integer</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<msg timestamp="20260223 08:31:29.049" level="INFO">${id_schema} = {'type': 'integer'}</msg>
+<status status="PASS" starttime="20260223 08:31:29.048" endtime="20260223 08:31:29.049"/>
+</kw>
+<kw name="Create Dictionary" library="BuiltIn">
+<var>${title_schema}</var>
+<arg>type=string</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<msg timestamp="20260223 08:31:29.050" level="INFO">${title_schema} = {'type': 'string'}</msg>
+<status status="PASS" starttime="20260223 08:31:29.049" endtime="20260223 08:31:29.050"/>
+</kw>
+<kw name="Create Dictionary" library="BuiltIn">
+<var>${body_schema}</var>
+<arg>type=string</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<msg timestamp="20260223 08:31:29.050" level="INFO">${body_schema} = {'type': 'string'}</msg>
+<status status="PASS" starttime="20260223 08:31:29.050" endtime="20260223 08:31:29.050"/>
+</kw>
+<kw name="Set To Dictionary" library="Collections">
+<arg>${properties}</arg>
+<arg>userId = ${userId_schema}</arg>
+<doc>Adds the given ``key_value_pairs`` and/or ``items`` to the ``dictionary``.</doc>
+<status status="PASS" starttime="20260223 08:31:29.050" endtime="20260223 08:31:29.051"/>
+</kw>
+<kw name="Set To Dictionary" library="Collections">
+<arg>${properties}</arg>
+<arg>id = ${id_schema}</arg>
+<doc>Adds the given ``key_value_pairs`` and/or ``items`` to the ``dictionary``.</doc>
+<status status="PASS" starttime="20260223 08:31:29.051" endtime="20260223 08:31:29.051"/>
+</kw>
+<kw name="Set To Dictionary" library="Collections">
+<arg>${properties}</arg>
+<arg>title = ${title_schema}</arg>
+<doc>Adds the given ``key_value_pairs`` and/or ``items`` to the ``dictionary``.</doc>
+<status status="PASS" starttime="20260223 08:31:29.051" endtime="20260223 08:31:29.051"/>
+</kw>
+<kw name="Set To Dictionary" library="Collections">
+<arg>${properties}</arg>
+<arg>body = ${body_schema}</arg>
+<doc>Adds the given ``key_value_pairs`` and/or ``items`` to the ``dictionary``.</doc>
+<status status="PASS" starttime="20260223 08:31:29.052" endtime="20260223 08:31:29.052"/>
+</kw>
+<kw name="Create List" library="BuiltIn">
+<var>${required}</var>
+<arg>userId</arg>
+<arg>id</arg>
+<arg>title</arg>
+<arg>body</arg>
+<doc>Returns a list containing given items.</doc>
+<msg timestamp="20260223 08:31:29.052" level="INFO">${required} = ['userId', 'id', 'title', 'body']</msg>
+<status status="PASS" starttime="20260223 08:31:29.052" endtime="20260223 08:31:29.052"/>
+</kw>
+<kw name="Set To Dictionary" library="Collections">
+<arg>${schema}</arg>
+<arg>properties = ${properties}</arg>
+<doc>Adds the given ``key_value_pairs`` and/or ``items`` to the ``dictionary``.</doc>
+<status status="PASS" starttime="20260223 08:31:29.053" endtime="20260223 08:31:29.053"/>
+</kw>
+<kw name="Set To Dictionary" library="Collections">
+<arg>${schema}</arg>
+<arg>required = ${required}</arg>
+<doc>Adds the given ``key_value_pairs`` and/or ``items`` to the ``dictionary``.</doc>
+<status status="PASS" starttime="20260223 08:31:29.053" endtime="20260223 08:31:29.053"/>
+</kw>
+<kw name="Validate Json By Schema" library="JSONLibrary">
+<arg>${res_json}</arg>
+<arg>${schema}</arg>
+<doc>Validate json object by json schema.
+Arguments:
+    - json_object: json as a dictionary object.
+    - schema: schema as a dictionary object.</doc>
+<status status="PASS" starttime="20260223 08:31:29.054" endtime="20260223 08:31:29.060"/>
+</kw>
+<kw name="Should Be Equal As Integers" library="BuiltIn">
+<arg>${res_json}[id]</arg>
+<arg>1</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<msg timestamp="20260223 08:31:29.060" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<status status="PASS" starttime="20260223 08:31:29.060" endtime="20260223 08:31:29.060"/>
+</kw>
+<kw name="Should Be True" library="BuiltIn">
+<arg>${res_json}[userId] &gt; 0</arg>
+<doc>Fails if the given condition is not true.</doc>
+<status status="PASS" starttime="20260223 08:31:29.060" endtime="20260223 08:31:29.061"/>
+</kw>
+<kw name="Should Not Be Empty" library="BuiltIn">
+<arg>${res_json}[title]</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<msg timestamp="20260223 08:31:29.061" level="INFO">Length is 74</msg>
+<status status="PASS" starttime="20260223 08:31:29.061" endtime="20260223 08:31:29.061"/>
+</kw>
+<kw name="Should Not Be Empty" library="BuiltIn">
+<arg>${res_json}[body]</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<msg timestamp="20260223 08:31:29.061" level="INFO">Length is 158</msg>
+<status status="PASS" starttime="20260223 08:31:29.061" endtime="20260223 08:31:29.061"/>
+</kw>
+<doc>Verify Get Post by ID API with JSON Schema Validation</doc>
+<status status="PASS" starttime="20260223 08:31:28.871" endtime="20260223 08:31:29.062"/>
+</test>
+<test id="s1-s3-t3" name="TC3 - Get Posts List" line="70">
+<kw name="Create Session" library="RequestsLibrary">
+<arg>json</arg>
+<arg>${BASE_URL}</arg>
+<arg>verify=True</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<msg timestamp="20260223 08:31:29.064" level="INFO">Creating Session using : alias=json, url=https://jsonplaceholder.typicode.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=True,                     debug=0 </msg>
+<status status="PASS" starttime="20260223 08:31:29.063" endtime="20260223 08:31:29.064"/>
+</kw>
+<kw name="GET On Session" library="RequestsLibrary">
+<var>${response}</var>
+<arg>json</arg>
+<arg>${USER_POSTS}</arg>
+<doc>Sends a GET request on a previously created HTTP Session.</doc>
+<msg timestamp="20260223 08:31:29.213" level="INFO">GET Request : url=https://jsonplaceholder.typicode.com/posts?userId=1 
+ path_url=/posts?userId=1 
+ headers={'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive'} 
+ body=None 
+ </msg>
+<msg timestamp="20260223 08:31:29.213" level="INFO">GET Response : url=https://jsonplaceholder.typicode.com/posts?userId=1 
+ status=200, reason=OK 
+ headers={'Date': 'Mon, 23 Feb 2026 01:25:18 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '1002', 'Connection': 'keep-alive', 'access-control-allow-credentials': 'true', 'Cache-Control': 'max-age=43200', 'Content-Encoding': 'gzip', 'etag': 'W/"aa6-j2NSH739l9uq40OywFMn7Y0C/iY"', 'expires': '-1', 'nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'pragma': 'no-cache', 'report-to': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=t1YiLy6QVr6f94vy3ctOhcM8s6ruOv%2FWL%2FL0FyLprOM%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1771332562"}],"max_age":3600}', 'reporting-endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=t1YiLy6QVr6f94vy3ctOhcM8s6ruOv%2FWL%2FL0FyLprOM%3D&amp;sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&amp;ts=1771332562"', 'Server': 'cloudflare', 'vary': 'Origin, Accept-Encoding', 'via': '2.0 heroku-router', 'x-content-type-options': 'nosniff', 'x-powered-by': 'Express', 'x-ratelimit-limit': '1000', 'x-ratelimit-remaining': '999', 'x-ratelimit-reset': '1771332572', 'Age': '18870', 'Accept-Ranges': 'bytes', 'cf-cache-status': 'HIT', 'CF-RAY': '9d22edb82d504e24-SIN', 'alt-svc': 'h3=":443"; ma=86400'} 
+ body=[
+  {
+    "userId": 1,
+    "id": 1,
+    "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+    "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+  },
+  {
+    "userId": 1,
+    "id": 2,
+    "title": "qui est esse",
+    "body": "est rerum tempore vitae\nsequi sint nihil reprehenderit dolor beatae ea dolores neque\nfugiat blanditiis voluptate porro vel nihil molestiae ut reiciendis\nqui aperiam non debitis possimus qui neque nisi nulla"
+  },
+  {
+    "userId": 1,
+    "id": 3,
+    "title": "ea molestias quasi exercitationem repellat qui ipsa sit aut",
+    "body": "et iusto sed quo iure\nvoluptatem occaecati omnis eligendi aut ad\nvoluptatem doloribus vel accusantium quis pariatur\nmolestiae porro eius odio et labore et velit aut"
+  },
+  {
+    "userId": 1,
+    "id": 4,
+    "title": "eum et est occaecati",
+    "body": "ullam et saepe reiciendis voluptatem adipisci\nsit amet autem assumenda provident rerum culpa\nquis hic commodi nesciunt rem tenetur doloremque ipsam iure\nquis sunt voluptatem rerum illo velit"
+  },
+  {
+    "userId": 1,
+    "id": 5,
+    "title": "nesciunt quas odio",
+    "body": "repudiandae veniam quaerat sunt sed\nalias aut fugiat sit autem sed est\nvoluptatem omnis possimus esse voluptatibus quis\nest aut tenetur dolor neque"
+  },
+  {
+    "userId": 1,
+    "id": 6,
+    "title": "dolorem eum magni eos aperiam quia",
+    "body": "ut aspernatur corporis harum nihil quis provident sequi\nmollitia nobis aliquid molestiae\nperspiciatis et ea nemo ab reprehenderit accusantium quas\nvoluptate dolores velit et doloremque molestiae"
+  },
+  {
+    "userId": 1,
+    "id": 7,
+    "title": "magnam facilis autem",
+    "body": "dolore placeat quibusdam ea quo vitae\nmagni quis enim qui quis quo nemo aut saepe\nquidem repellat excepturi ut quia\nsunt ut sequi eos ea sed quas"
+  },
+  {
+    "userId": 1,
+    "id": 8,
+    "title": "dolorem dolore est ipsam",
+    "body": "dignissimos aperiam dolorem qui eum\nfacilis quibusdam animi sint suscipit qui sint possimus cum\nquaerat magni maiores excepturi\nipsam ut commodi dolor voluptatum modi aut vitae"
+  },
+  {
+    "userId": 1,
+    "id": 9,
+    "title": "nesciunt iure omnis dolorem tempora et accusantium",
+    "body": "consectetur animi nesciunt iure dolore\nenim quia ad\nveniam autem ut quam aut nobis\net est aut quod aut provident voluptas autem voluptas"
+  },
+  {
+    "userId": 1,
+    "id": 10,
+    "title": "optio molestias id quia eum",
+    "body": "quo et expedita modi cum officia vel magni\ndoloribus qui repudiandae\nvero nisi sit\nquos veniam quod sed accusamus veritatis error"
+  }
+] 
+ </msg>
+<msg timestamp="20260223 08:31:29.213" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<status status="PASS" starttime="20260223 08:31:29.064" endtime="20260223 08:31:29.213"/>
+</kw>
+<kw name="Should Be Equal As Integers" library="BuiltIn">
+<arg>${response.status_code}</arg>
+<arg>200</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<msg timestamp="20260223 08:31:29.215" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<status status="PASS" starttime="20260223 08:31:29.214" endtime="20260223 08:31:29.215"/>
+</kw>
+<kw name="Should Be Equal" library="BuiltIn">
+<arg>${response.reason}</arg>
+<arg>OK</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" starttime="20260223 08:31:29.215" endtime="20260223 08:31:29.217"/>
+</kw>
+<kw name="Set Variable" library="BuiltIn">
+<var>${res_json}</var>
+<arg>${response.json()}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<msg timestamp="20260223 08:31:29.219" level="INFO">${res_json} = [{'userId': 1, 'id': 1, 'title': 'sunt aut facere repellat provident occaecati excepturi optio reprehenderit', 'body': 'quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderi...</msg>
+<status status="PASS" starttime="20260223 08:31:29.217" endtime="20260223 08:31:29.219"/>
+</kw>
+<kw name="Get Length" library="BuiltIn">
+<var>${length}</var>
+<arg>${res_json}</arg>
+<doc>Returns and logs the length of the given item as an integer.</doc>
+<msg timestamp="20260223 08:31:29.220" level="INFO">Length is 10</msg>
+<msg timestamp="20260223 08:31:29.220" level="INFO">${length} = 10</msg>
+<status status="PASS" starttime="20260223 08:31:29.219" endtime="20260223 08:31:29.220"/>
+</kw>
+<kw name="Should Be True" library="BuiltIn">
+<arg>${length} &gt; 0</arg>
+<doc>Fails if the given condition is not true.</doc>
+<status status="PASS" starttime="20260223 08:31:29.220" endtime="20260223 08:31:29.221"/>
+</kw>
+<for flavor="IN RANGE">
+<var>${index}</var>
+<value>0</value>
+<value>5</value>
+<iter>
+<var name="${index}">0</var>
+<kw name="Get From List" library="Collections">
+<var>${item}</var>
+<arg>${res_json}</arg>
+<arg>${index}</arg>
+<doc>Returns the value specified with an ``index`` from ``list``.</doc>
+<msg timestamp="20260223 08:31:29.222" level="INFO">${item} = {'userId': 1, 'id': 1, 'title': 'sunt aut facere repellat provident occaecati excepturi optio reprehenderit', 'body': 'quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit...</msg>
+<status status="PASS" starttime="20260223 08:31:29.221" endtime="20260223 08:31:29.222"/>
+</kw>
+<kw name="Should Be Equal As Integers" library="BuiltIn">
+<arg>${item}[userId]</arg>
+<arg>1</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<msg timestamp="20260223 08:31:29.222" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<status status="PASS" starttime="20260223 08:31:29.222" endtime="20260223 08:31:29.222"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:29.221" endtime="20260223 08:31:29.222"/>
+</iter>
+<iter>
+<var name="${index}">1</var>
+<kw name="Get From List" library="Collections">
+<var>${item}</var>
+<arg>${res_json}</arg>
+<arg>${index}</arg>
+<doc>Returns the value specified with an ``index`` from ``list``.</doc>
+<msg timestamp="20260223 08:31:29.223" level="INFO">${item} = {'userId': 1, 'id': 2, 'title': 'qui est esse', 'body': 'est rerum tempore vitae\nsequi sint nihil reprehenderit dolor beatae ea dolores neque\nfugiat blanditiis voluptate porro vel nihil molestiae ut...</msg>
+<status status="PASS" starttime="20260223 08:31:29.223" endtime="20260223 08:31:29.223"/>
+</kw>
+<kw name="Should Be Equal As Integers" library="BuiltIn">
+<arg>${item}[userId]</arg>
+<arg>1</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<msg timestamp="20260223 08:31:29.223" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<status status="PASS" starttime="20260223 08:31:29.223" endtime="20260223 08:31:29.223"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:29.223" endtime="20260223 08:31:29.223"/>
+</iter>
+<iter>
+<var name="${index}">2</var>
+<kw name="Get From List" library="Collections">
+<var>${item}</var>
+<arg>${res_json}</arg>
+<arg>${index}</arg>
+<doc>Returns the value specified with an ``index`` from ``list``.</doc>
+<msg timestamp="20260223 08:31:29.224" level="INFO">${item} = {'userId': 1, 'id': 3, 'title': 'ea molestias quasi exercitationem repellat qui ipsa sit aut', 'body': 'et iusto sed quo iure\nvoluptatem occaecati omnis eligendi aut ad\nvoluptatem doloribus vel accu...</msg>
+<status status="PASS" starttime="20260223 08:31:29.224" endtime="20260223 08:31:29.224"/>
+</kw>
+<kw name="Should Be Equal As Integers" library="BuiltIn">
+<arg>${item}[userId]</arg>
+<arg>1</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<msg timestamp="20260223 08:31:29.224" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<status status="PASS" starttime="20260223 08:31:29.224" endtime="20260223 08:31:29.224"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:29.223" endtime="20260223 08:31:29.224"/>
+</iter>
+<iter>
+<var name="${index}">3</var>
+<kw name="Get From List" library="Collections">
+<var>${item}</var>
+<arg>${res_json}</arg>
+<arg>${index}</arg>
+<doc>Returns the value specified with an ``index`` from ``list``.</doc>
+<msg timestamp="20260223 08:31:29.225" level="INFO">${item} = {'userId': 1, 'id': 4, 'title': 'eum et est occaecati', 'body': 'ullam et saepe reiciendis voluptatem adipisci\nsit amet autem assumenda provident rerum culpa\nquis hic commodi nesciunt rem tenetur do...</msg>
+<status status="PASS" starttime="20260223 08:31:29.225" endtime="20260223 08:31:29.225"/>
+</kw>
+<kw name="Should Be Equal As Integers" library="BuiltIn">
+<arg>${item}[userId]</arg>
+<arg>1</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<msg timestamp="20260223 08:31:29.226" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<status status="PASS" starttime="20260223 08:31:29.225" endtime="20260223 08:31:29.226"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:29.224" endtime="20260223 08:31:29.226"/>
+</iter>
+<iter>
+<var name="${index}">4</var>
+<kw name="Get From List" library="Collections">
+<var>${item}</var>
+<arg>${res_json}</arg>
+<arg>${index}</arg>
+<doc>Returns the value specified with an ``index`` from ``list``.</doc>
+<msg timestamp="20260223 08:31:29.227" level="INFO">${item} = {'userId': 1, 'id': 5, 'title': 'nesciunt quas odio', 'body': 'repudiandae veniam quaerat sunt sed\nalias aut fugiat sit autem sed est\nvoluptatem omnis possimus esse voluptatibus quis\nest aut tenetu...</msg>
+<status status="PASS" starttime="20260223 08:31:29.226" endtime="20260223 08:31:29.227"/>
+</kw>
+<kw name="Should Be Equal As Integers" library="BuiltIn">
+<arg>${item}[userId]</arg>
+<arg>1</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<msg timestamp="20260223 08:31:29.227" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<status status="PASS" starttime="20260223 08:31:29.227" endtime="20260223 08:31:29.227"/>
+</kw>
+<status status="PASS" starttime="20260223 08:31:29.226" endtime="20260223 08:31:29.227"/>
+</iter>
+<status status="PASS" starttime="20260223 08:31:29.221" endtime="20260223 08:31:29.227"/>
+</for>
+<doc>Verify Get Posts List by userId</doc>
+<status status="PASS" starttime="20260223 08:31:29.062" endtime="20260223 08:31:29.227"/>
+</test>
+<status status="PASS" starttime="20260223 08:31:28.300" endtime="20260223 08:31:29.228"/>
+</suite>
+<status status="PASS" starttime="20260223 08:31:07.851" endtime="20260223 08:31:29.229"/>
+</suite>
+<statistics>
+<total>
+<stat pass="5" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="5" fail="0" skip="0" id="s1" name="Tests">Tests</stat>
+<stat pass="1" fail="0" skip="0" id="s1-s1" name="TestQuestion01">Tests.TestQuestion01</stat>
+<stat pass="1" fail="0" skip="0" id="s1-s2" name="TestQuestion02">Tests.TestQuestion02</stat>
+<stat pass="3" fail="0" skip="0" id="s1-s3" name="TestQuestion03">Tests.TestQuestion03</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
